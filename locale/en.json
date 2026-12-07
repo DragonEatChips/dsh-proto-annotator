@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Prototype annotations",
+    "description": "Click components or marquee-select areas on a prototype to leave change notes; they are stored next to the page and exposed to the model as a source-line brief.",
+    "detail": "README.md"
+  }
+}

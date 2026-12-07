@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "原型标注",
+    "description": "在原型页面上点组件写修改意见、框选区域写新增；标注落盘为 sidecar，模型可用 proto_annotations 拿出带源码行的修改单，改完回填状态。",
+    "detail": "README.md"
+  }
+}
