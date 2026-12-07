@@ -1,3 +1,9 @@
+## 0.6.2 — 2026-12-08
+
+- 正式发布到 npm（`dsh-proto-annotator`）。
+- 修复 `publicBase` 在桌面壳（`dsh-app://app`）下返回相对地址的问题：优先用 `webServer.getOrigin()`，否则回退 Host 头。
+- 新增 `GET /api/link` 与工具 `link`，对已有标注副本补取打开地址。
+
 # 变更记录
 
 ## 0.6.1（2026-12-08）
