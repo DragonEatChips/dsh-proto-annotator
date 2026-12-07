@@ -1,0 +1,12 @@
+{
+  "slug": "DragonEatChips/dsh-proto-annotator",
+  "owner": "DragonEatChips",
+  "name": "dsh-proto-annotator",
+  "short": "原型标注",
+  "npm": 1,
+  "cat": "tools",
+  "tag": "Tools & Capabilities",
+  "desc": "Prototype annotation for DeepSeek Harness: click any component on an HTML prototype to leave a change note (leave it empty to delete the element), or marquee-select an area to describe an addition. Notes are stored next to the page as a sidecar; the model reads them as a brief with source line numbers and before/after requirements, edits the original file, and marks items applied. Annotation copies never touch the original.",
+  "cmd": "dsh plugin --profile web add dsh-proto-annotator",
+  "href": "/p/DragonEatChips/dsh-proto-annotator/"
+}

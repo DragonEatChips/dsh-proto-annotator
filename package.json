@@ -57,5 +57,13 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:DragonEatChips/dsh-proto-annotator.git"
+  },
+  "homepage": "https://github.com/DragonEatChips/dsh-proto-annotator#readme",
+  "bugs": {
+    "url": "https://github.com/DragonEatChips/dsh-proto-annotator/issues"
   }
 }

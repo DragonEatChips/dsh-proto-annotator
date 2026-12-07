@@ -15,7 +15,7 @@
 
 在 DeepSeek Harness 的 **设置 → 插件 → 安装** 里填包名 `dsh-proto-annotator`（发布后）或本机目录绝对路径（开发时）。装完重启，右侧栏出现「原型标注」标签页。
 
-agent 侧等价调用：`plugin_manager({ action: "install_bundle", target: "dsh-proto-annotator" })`。
+命令行等价：`dsh plugin --profile web add dsh-proto-annotator`（Web 端）或 `dsh plugin add dsh-proto-annotator`（桌面端）；agent 侧等价 `plugin_manager({ action: "install_bundle", target: "dsh-proto-annotator" })`。
 
 ## 三步上手
 
