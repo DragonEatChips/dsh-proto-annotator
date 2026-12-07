@@ -21,7 +21,7 @@ agent 侧等价调用：`plugin_manager({ action: "install_bundle", target: "dsh
 
 1. **打开原型**：右侧栏选中页面 → 点「在浏览器打开」（自动复制副本，原件不动）。
 2. **标注**：`E` 点组件写意见（留空回车=删除该元素）；`R` 框选区域写新增内容。
-3. **交给 agent**：页面右下工具条点「结束并复制」，回到会话说「按标注改」；agent 调 `proto_annotations` 取修改单，改原件、回填状态。
+3. **交给 agent**：页面右下工具条点「复制 MD」，回到会话说「按标注改」；agent 调 `proto_annotations` 取修改单，改原件、回填状态。
 
 ## 工具（agent 侧）
 

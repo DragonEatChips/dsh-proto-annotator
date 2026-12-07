@@ -1,6 +1,6 @@
 {
   "name": "dsh-proto-annotator",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "type": "module",
   "description": "原型标注：在原型页面上点组件、框选区域写修改意见，生成带源码行与改前改后的修改单，标注结束即可让 agent 改原型。",
   "icon": "icon.svg",
